@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hook",
+    "spoken": "This dog sent a tennis ball sixty miles by train. Every single morning.",
+    "speed": 1.05
+  },
+  {
+    "id": "meet",
+    "spoken": "At eight sharp, Pickle would march up to the conductor,",
+    "speed": 1.06,
+    "pause": 0.05
+  },
+  {
+    "id": "drop",
+    "spoken": "drop a soggy ball in his hand, and walk away.",
+    "speed": 1.01
+  },
+  {
+    "id": "wait",
+    "spoken": "Now here's the weird part. At six, he'd come back.",
+    "speed": 1.04
+  },
+  {
+    "id": "return",
+    "spoken": "And the very same ball would be waiting for him.",
+    "speed": 0.98
+  },
+  {
+    "id": "mark",
+    "spoken": "The conductor was sure somebody was swapping them. So he drew a little star on it.",
+    "speed": 1.07
+  },
+  {
+    "id": "test",
+    "spoken": "That evening? Same star. Different teeth marks.",
+    "speed": 0.94,
+    "pause": 0.35
+  },
+  {
+    "id": "follow",
+    "spoken": "So the next morning, he stayed aboard for all sixty miles.",
+    "speed": 1.09
+  },
+  {
+    "id": "reveal",
+    "spoken": "And there, on the platform, was a second dog.",
+    "speed": 0.96,
+    "pause": 0.32,
+    "labels": [
+      "And",
+      "there,",
+      "on the",
+      "platform,",
+      "was a",
+      "second",
+      "dog."
+    ]
+  },
+  {
+    "id": "catch",
+    "spoken": "She caught the ball, ran one lap around the station,",
+    "speed": 1.09,
+    "pause": 0.04
+  },
+  {
+    "id": "send",
+    "spoken": "then dropped it right back on the train.",
+    "speed": 1.04,
+    "labels": [
+      "then",
+      "dropped",
+      "it",
+      "right",
+      "back",
+      "on the",
+      "train."
+    ]
+  },
+  {
+    "id": "snow",
+    "spoken": "On Friday, the conductor brought her along to meet Pickle.",
+    "speed": 0.99
+  },
+  {
+    "id": "snowdog",
+    "spoken": "He put the ball between them. Neither dog moved.",
+    "speed": 0.97,
+    "pause": 0.7
+  },
+  {
+    "id": "friend",
+    "spoken": "They both looked up at him. And that's when it hit him.",
+    "speed": 0.97
+  },
+  {
+    "id": "end",
+    "spoken": "These two dogs had spent the entire winter teaching a man to play fetch.",
+    "speed": 0.93,
+    "pause": 0.85
+  }
+]

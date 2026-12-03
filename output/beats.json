@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.73446,
+    "text": "This dog sent a tennis ball sixty miles by train. Every single morning."
+  },
+  {
+    "id": "meet",
+    "start": 4.95446,
+    "speech_end": 8.01887,
+    "text": "At eight sharp, Pickle would march up to the conductor,"
+  },
+  {
+    "id": "drop",
+    "start": 8.06888,
+    "speech_end": 10.93592,
+    "text": "drop a soggy ball in his hand, and walk away."
+  },
+  {
+    "id": "wait",
+    "start": 11.15592,
+    "speech_end": 14.31954,
+    "text": "Now here's the weird part. At six, he'd come back."
+  },
+  {
+    "id": "return",
+    "start": 14.53954,
+    "speech_end": 17.21804,
+    "text": "And the very same ball would be waiting for him."
+  },
+  {
+    "id": "mark",
+    "start": 17.43804,
+    "speech_end": 21.88638,
+    "text": "The conductor was sure somebody was swapping them. So he drew a little star on it."
+  },
+  {
+    "id": "test",
+    "start": 22.10637,
+    "speech_end": 25.13404,
+    "text": "That evening? Same star. Different teeth marks."
+  },
+  {
+    "id": "follow",
+    "start": 25.48404,
+    "speech_end": 29.10729,
+    "text": "So the next morning, he stayed aboard for all sixty miles."
+  },
+  {
+    "id": "reveal",
+    "start": 29.32729,
+    "speech_end": 32.18625,
+    "text": "And there, on the platform, was a second dog."
+  },
+  {
+    "id": "catch",
+    "start": 32.50625,
+    "speech_end": 35.42312,
+    "text": "She caught the ball, ran one lap around the station,"
+  },
+  {
+    "id": "send",
+    "start": 35.46312,
+    "speech_end": 37.60758,
+    "text": "then dropped it right back on the train."
+  },
+  {
+    "id": "snow",
+    "start": 37.82758,
+    "speech_end": 41.38658,
+    "text": "On Friday, the conductor brought her along to meet Pickle."
+  },
+  {
+    "id": "snowdog",
+    "start": 41.60658,
+    "speech_end": 44.7805,
+    "text": "He put the ball between them. Neither dog moved."
+  },
+  {
+    "id": "friend",
+    "start": 45.4805,
+    "speech_end": 48.36171,
+    "text": "They both looked up at him. And that's when it hit him."
+  },
+  {
+    "id": "end",
+    "start": 48.58171,
+    "speech_end": 53.30383,
+    "text": "These two dogs had spent the entire winter teaching a man to play fetch."
+  }
+]

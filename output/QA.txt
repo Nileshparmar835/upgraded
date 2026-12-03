@@ -1,0 +1,16 @@
+1625 frames | 54.166667 seconds | 1080 x 1920, 30 fps | H.264, AAC
+Full decode passed. 156 aligned groups. 77 subtitle cues.
+
+
+  Integrated loudness:
+    I:         -15.2 LUFS
+    Threshold: -25.7 LUFS
+
+  Loudness range:
+    LRA:         1.5 LU
+    Threshold: -35.7 LUFS
+    LRA low:   -16.4 LUFS
+    LRA high:  -14.9 LUFS
+
+  True peak:
+    Peak:       -1.9 dBFS
